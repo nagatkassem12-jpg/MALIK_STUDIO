@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malik Studio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(to bottom, #000, #111, #000);
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 90px;
+      letter-spacing: 5px;
+      background: linear-gradient(to right, white, gray);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glow 2s infinite alternate;
+    }
+
+    header p {
+      color: #bbb;
+      font-size: 24px;
+      margin-top: 20px;
+      max-width: 700px;
+    }
+
+    .btn {
+      margin-top: 40px;
+      padding: 15px 35px;
+      border-radius: 50px;
+      background: white;
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      transform: scale(1.1);
+    }
+
+    .projects {
+      padding: 100px 40px;
+      text-align: center;
+    }
+
+    .projects h2 {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+
+    .projects p {
+      color: #aaa;
+      margin-bottom: 60px;
+      font-size: 20px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: linear-gradient(145deg, #111, #1a1a1a);
+      border: 1px solid #333;
+      border-radius: 30px;
+      padding: 40px;
+      transition: 0.4s;
+      box-shadow: 0 0 30px rgba(255,255,255,0.05);
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 0 40px rgba(255,255,255,0.15);
+    }
+
+    .emoji {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+
+    .card h3 {
+      font-size: 38px;
+      margin-bottom: 20px;
+    }
+
+    .card p {
+      color: #bbb;
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    footer {
+      border-top: 1px solid #222;
+      text-align: center;
+      padding: 30px;
+      color: #777;
+      font-size: 18px;
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 10px rgba(255,255,255,0.2);
+      }
+      to {
+        text-shadow: 0 0 25px rgba(255,255,255,0.7);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MALIK STUDIO</h1>
+    <p>
+      Creating futuristic websites, games, and creative digital experiences.
+    </p>
+    <a href="#projects" class="btn">Explore Projects</a>
+  </header>
+
+  <section class="projects" id="projects">
+    <h2>Featured Projects</h2>
+    <p>Luxury Apple-style portfolio showcasing Malik's best creations.</p>
+
+    <div class="cards">
+
+      <div class="card">
+        <div class="emoji">🏎️</div>
+        <h3>Car Game</h3>
+        <p>
+          A fun arcade racing game with fast gameplay and smooth controls.
+        </p>
+        <a href="https://nagakassem12-jpg.github.io/car-game" target="_blank" class="btn">
+          Play Now
+        </a>
+      </div>
+
+      <div class="card">
+        <div class="emoji">🌍</div>
+        <h3>Protect The Environment</h3>
+        <p>
+          An educational website encouraging people to protect nature and the planet.
+        </p>
+        <a href="https://nagatkassem12-jpg.github.io/how-to-protect-the-environment" target="_blank" class="btn">
+          Visit Website
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Malik Studio — Designed with style.
+  </footer>
+
+</body>
+</html>
